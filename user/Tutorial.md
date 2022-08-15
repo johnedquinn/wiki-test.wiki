@@ -1,0 +1,3 @@
+# PartiQL Tutorial 
+
+TBD
