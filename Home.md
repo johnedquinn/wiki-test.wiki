@@ -1,5 +1,7 @@
 # PartiQL's Documentation
 
+Example change.
+
 The user's guide provides an explanation of the features implemented by PartiQL's kotlin implementation. 
 
  *This document is an early draft, contributions welcome!*
