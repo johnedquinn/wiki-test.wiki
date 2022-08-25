@@ -1,5 +1,7 @@
 # Overview
 
+TODO: Test 8
+
 This project is an implementation of the [PartiQL Specification](https://partiql.org/assets/PartiQL-Specification.pdf).
 PartiQL is based on SQL-92 and has added support for working with schemaless hierarchical data. PartiQL’s extensions to
 SQL are easy to understand, treat nested data as first class citizens and compose seamlessly with each other and SQL.
@@ -41,5 +43,5 @@ To contribute to this wiki, there are some items to remember:
 
 # License
 
-This project is licensed under the Apache-2.0 License. Please see our 
+This project is licensed under the Apache-2.0 License. Please see our official 
 [LICENSE](https://github.com/partiql/partiql-lang-kotlin/blob/main/LICENSE) here.
